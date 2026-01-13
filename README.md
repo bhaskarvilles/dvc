@@ -25,8 +25,8 @@ A modern distributed version control system designed for **monorepos**, **massiv
 ### From Source
 
 ```bash
-git clone https://github.com/yourusername/nexus.git
-cd nexus
+git clone https://github.com/bhaskarvilles/dvc.git
+cd dvc
 cargo build --release
 cargo install --path .
 ```
